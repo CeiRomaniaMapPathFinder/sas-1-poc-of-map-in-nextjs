@@ -1,0 +1,208 @@
+.controls {
+  display: grid;
+  grid-template-columns:
+    minmax(160px, 1fr)
+    auto
+    minmax(160px, 1fr)
+    auto
+    auto;
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.select {
+  width: 100%;
+  padding: 15px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  color: #111827;
+  font-size: 16px;
+}
+
+.button {
+  min-height: 42px;
+  padding: 15px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #f8fafc;
+}
+
+.modeButton {
+  white-space: nowrap;
+}
+
+.activeStart {
+  border-color: #16a34a;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.activeGoal {
+  border-color: #dc2626;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.resetButton {
+  background: #f1f5f9;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+}
+
+.startDot {
+  background: #16a34a;
+}
+
+.goalDot {
+  background: #dc2626;
+}
+
+.warning {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.graphWrapper {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #dbe3ee;
+  border-radius: 18px;
+  background: #f8fafc;
+}
+
+.graph {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 520px;
+}
+
+.graphBackground {
+  fill: #f8fafc;
+}
+
+.roadLine {
+  stroke: #64748b;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.pathLine {
+  stroke: #2563eb;
+  stroke-width: 6;
+  stroke-linecap: round;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.roadCost {
+  fill: #1d4ed8;
+  stroke: #ffffff;
+  stroke-width: 6px;
+  paint-order: stroke;
+  font-size: 16px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.cityNode {
+  cursor: pointer;
+}
+
+.cityNode:hover circle:first-of-type {
+  stroke-width: 6;
+}
+
+.cityLabel {
+  fill: #111827;
+  stroke: #ffffff;
+  stroke-width: 5px;
+  paint-order: stroke;
+  font-size: 16px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.legendText {
+  fill: #374151;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.note {
+  margin-top: 12px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .resetButton {
+    grid-column: 1 / -1;
+  }
+
+  .graph {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 560px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .resetButton {
+    grid-column: auto;
+  }
+
+  .graph {
+    min-height: 320px;
+  }
+}
