@@ -10,26 +10,26 @@ type Point = {
 
 const CITIES = {
 
-    Arad: { x: 100, y: 210 },
-    Zerind: { x: 150, y: 135 },
-    Oradea: { x: 215, y: 75 },
-    Sibiu: { x: 320, y: 255 },
-    Timisoara: { x: 105, y: 350 },
-    Lugoj: { x: 195, y: 405 },
-    Mehadia: { x: 220, y: 485 },
-    Drobeta: { x: 225, y: 570 },
-    Craiova: { x: 405, y: 585 },
-    "Rimnicu Vilcea": { x: 380, y: 335 },
-    Fagaras: { x: 515, y: 255 },
-    Pitesti: { x: 565, y: 415 },
-    Bucharest: { x: 730, y: 480 },
-    Giurgiu: { x: 700, y: 590 },
-    Urziceni: { x: 820, y: 420 },
-    Hirsova: { x: 930, y: 420 },
-    Eforie: { x: 975, y: 505 },
-    Vaslui: { x: 875, y: 270 },
-    Iasi: { x: 830, y: 165 },
-    Neamt: { x: 720, y: 95 },
+    Arad: { x: 105, y: 195 },
+    Zerind: { x: 130, y: 125 },
+    Oradea: { x: 170, y: 50 },
+    Sibiu: { x: 305, y: 255 },
+    Timisoara: { x: 105, y: 345 },
+    Lugoj: { x: 235, y: 405 },
+    Mehadia: { x: 235, y: 475 },
+    Drobeta: { x: 235, y: 550 },
+    Craiova: { x: 385, y: 570 },
+    "Rimnicu Vilcea": { x: 355, y: 345 },
+    Fagaras: { x: 480, y: 275 },
+    Pitesti: { x: 510, y: 425 },
+    Bucharest: { x: 650, y: 495 },
+    Giurgiu: { x: 605, y: 600 },
+    Urziceni: { x: 745, y: 460 },
+    Hirsova: { x: 880, y: 460 },
+    Eforie: { x: 930, y: 560 },
+    Vaslui: { x: 840, y: 280 },
+    Iasi: { x: 775, y: 170 },
+    Neamt: { x: 660, y: 115 },
 } satisfies Record<string, Point>;
 
 type CityName = keyof typeof CITIES;
@@ -47,162 +47,162 @@ const ROADS: Road[] = [
         from: "Arad",
         to: "Zerind",
         cost: 75,
-        labelX: 100,
-        labelY: 165,
+        labelX: 90,
+        labelY: 155,
     },
     {
         from: "Zerind",
         to: "Oradea",
         cost: 71,
-        labelX: 170,
-        labelY: 90,
+        labelX: 120,
+        labelY: 80,
     },
     {
         from: "Oradea",
         to: "Sibiu",
         cost: 151,
-        labelX: 300,
-        labelY: 165,
+        labelX: 260,
+        labelY: 145,
     },
     {
         from: "Arad",
         to: "Sibiu",
         cost: 140,
         labelX: 205,
-        labelY: 215,
+        labelY: 210,
     },
     {
         from: "Arad",
         to: "Timisoara",
         cost: 118,
-        labelX: 75,
-        labelY: 295,
+        labelX: 80,
+        labelY: 280,
     },
     {
         from: "Timisoara",
         to: "Lugoj",
         cost: 111,
-        labelX: 135,
-        labelY: 400,
+        labelX: 160,
+        labelY: 395,
     },
     {
         from: "Lugoj",
         to: "Mehadia",
         cost: 70,
-        labelX: 185,
-        labelY: 455,
+        labelX: 210,
+        labelY: 450,
     },
     {
         from: "Mehadia",
         to: "Drobeta",
         cost: 75,
-        labelX: 195,
-        labelY: 535,
+        labelX: 210,
+        labelY: 525,
     },
     {
         from: "Drobeta",
         to: "Craiova",
         cost: 120,
-        labelX: 315,
-        labelY: 560,
+        labelX: 310,
+        labelY: 545,
     },
     {
         from: "Craiova",
         to: "Rimnicu Vilcea",
         cost: 146,
-        labelX: 365,
+        labelX: 395,
         labelY: 470,
     },
     {
         from: "Craiova",
         to: "Pitesti",
         cost: 138,
-        labelX: 505,
+        labelX: 465,
         labelY: 515,
     },
     {
         from: "Sibiu",
         to: "Rimnicu Vilcea",
         cost: 80,
-        labelX: 370,
-        labelY: 290,
+        labelX: 350,
+        labelY: 300,
     },
     {
         from: "Sibiu",
         to: "Fagaras",
         cost: 99,
-        labelX: 420,
-        labelY: 240,
+        labelX: 405,
+        labelY: 250,
     },
     {
         from: "Rimnicu Vilcea",
         to: "Pitesti",
         cost: 97,
-        labelX: 480,
-        labelY: 360,
+        labelX: 420,
+        labelY: 410,
     },
     {
         from: "Fagaras",
         to: "Bucharest",
         cost: 211,
-        labelX: 630,
-        labelY: 335,
+        labelX: 595,
+        labelY: 385,
     },
     {
         from: "Pitesti",
         to: "Bucharest",
         cost: 101,
-        labelX: 640,
-        labelY: 425,
+        labelX: 560,
+        labelY: 475,
     },
     {
         from: "Bucharest",
         to: "Giurgiu",
         cost: 90,
-        labelX: 690,
-        labelY: 535,
+        labelX: 640,
+        labelY: 565,
     },
     {
         from: "Bucharest",
         to: "Urziceni",
         cost: 85,
-        labelX: 785,
-        labelY: 470,
+        labelX: 690,
+        labelY: 460,
     },
     {
         from: "Urziceni",
         to: "Hirsova",
         cost: 98,
-        labelX: 875,
-        labelY: 405,
+        labelX: 820,
+        labelY: 445,
     },
     {
         from: "Hirsova",
         to: "Eforie",
         cost: 86,
-        labelX: 975,
-        labelY: 455,
+        labelX: 925,
+        labelY: 510,
     },
     {
         from: "Urziceni",
         to: "Vaslui",
         cost: 142,
-        labelX: 870,
-        labelY: 355,
+        labelX: 820,
+        labelY: 375,
     },
     {
         from: "Vaslui",
         to: "Iasi",
         cost: 92,
-        labelX: 875,
-        labelY: 215,
+        labelX: 830,
+        labelY: 225,
     },
     {
         from: "Iasi",
         to: "Neamt",
         cost: 87,
-        labelX: 785,
-        labelY: 115,
+        labelX: 730,
+        labelY: 130,
     },
 ];
 
@@ -291,9 +291,8 @@ export default function RomaniaMap() {
 
                 <button
                     type="button"
-                    className={`${styles.button} ${styles.modeButton} ${
-                        selectionMode === "start" ? styles.activeStart : ""
-                    }`}
+                    className={`${styles.button} ${styles.modeButton} ${selectionMode === "start" ? styles.activeStart : ""
+                        }`}
                     onClick={() => setSelectionMode("start")}
                 >
                     Select start on map
@@ -323,9 +322,8 @@ export default function RomaniaMap() {
 
                 <button
                     type="button"
-                    className={`${styles.button} ${styles.modeButton} ${
-                        selectionMode === "goal" ? styles.activeGoal : ""
-                    }`}
+                    className={`${styles.button} ${styles.modeButton} ${selectionMode === "goal" ? styles.activeGoal : ""
+                        }`}
                     onClick={() => setSelectionMode("goal")}
                 >
                     Select goal on map
@@ -390,7 +388,18 @@ export default function RomaniaMap() {
                         rx="24"
                         className={styles.graphBackground}
                     />
-
+                    {/* <image
+                        href="/romania-prototype.png"
+                        x="20"
+                        y="20"
+                        width="980"
+                        height="620"
+                        preserveAspectRatio="none"
+                        opacity="0.22"
+                        pointerEvents="none"
+                        aria-hidden="true"
+                        transform="translate(490 310) scale(1) translate(-490 -310)"
+                    /> */}
                     <g aria-label="Road connections">
                         {ROADS.map((road) => {
                             const start = CITIES[road.from];
