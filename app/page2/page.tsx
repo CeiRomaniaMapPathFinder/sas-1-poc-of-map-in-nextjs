@@ -61,7 +61,7 @@ export default async function PageTwo({ searchParams }: PageTwoProps) {
           </div>
           <p className='mb-2 text-xl font-bold text-[48px]'>COMPARISON</p>
           <p className='mb-5 text-gray-600 text-2xl'>{routeText}</p>
-          <div className="w-[500px] h-fit p-18 flex  rounded-[15px] bg-[#ffffff] justify-center">
+          <div className="w-[500px] h-fit p-14 flex  rounded-[15px] bg-[#ffffff] justify-center">
               <div>
                   <div className='flex flex-col items-center '>
                       <p className='text-[40px] font-bold'>BFS vs. A*</p>
@@ -113,7 +113,7 @@ export default async function PageTwo({ searchParams }: PageTwoProps) {
             </div>
   
           </div>
-          <div className='flex flex-1 flex-col gap-30'>
+          <div className='flex flex-1 flex-col gap-23'>
             {comparisonData.map((item) => {
               const bfsValue = Number.parseFloat(item.bfs);
               const astarValue = Number.parseFloat(item.astar);
